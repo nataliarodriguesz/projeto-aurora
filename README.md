@@ -2,7 +2,7 @@
 
 Aurora é uma landing page desenvolvida como parte de um projeto interdisciplinar das disciplinas de **Mentalidade Empreendedora e Criativa** e **Front-End**. A proposta do projeto é apresentar uma rede social inovadora onde a música se torna uma linguagem universal para expressar emoções, criar conexões genuínas e aproximar pessoas com sentimentos e gostos musicais semelhantes.
 
-🔗 Acesse o sistema: https://nataliarodriguesz.github.io/aep-denuncias-urbanas/
+🔗 Acesse o sistema: https://nataliarodriguesz.github.io/projeto-aurora/
 
 ## 📖 Sobre o Projeto
 
