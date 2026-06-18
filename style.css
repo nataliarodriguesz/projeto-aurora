@@ -1,0 +1,384 @@
+/* RESET INICIAL */
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Inter, sans-serif;
+    scroll-behavior:smooth;
+}
+
+
+/* CONFIGURAÇÕES GERAIS */
+body {
+    background:#050816;
+    color:white;
+    overflow-x:hidden;
+}
+
+section {
+    padding:100px 8%;
+}
+
+h2 {
+    font-size:3rem;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.subtitle {
+    text-align:center;
+    color:#94a3b8;
+    margin-bottom:60px;
+}
+
+/* MENU DE NAVEGAÇÃO */
+.navbar {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:16px 8%;
+    z-index:999;
+    background:rgba(5,8,22,.2);
+    backdrop-filter:blur(20px);
+    border-bottom:1px solid rgba(255,255,255,.05);
+
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+}
+
+/* NAVEGAÇÃO: logo */
+.logo {
+    font-size:1.5rem;
+    font-weight:700;
+}
+
+.logo-img {
+    height:55px;
+    display:block;
+}
+
+/* NAVEGAÇÃO: links */
+.nav-links {
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+.nav-links a { 
+    color:white;
+    text-decoration:none;
+}
+
+.nav-btn {
+    padding:10px 24px;
+    font-size:.95rem;
+}
+
+/* BOTÕES*/
+.btn {
+    padding:14px 28px;
+    border:none;
+    border-radius:999px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.btn-primary {
+    background:linear-gradient(
+    90deg,
+    #00f7ff,
+    #6d28d9
+    );
+    color:white;
+}
+
+.btn-outline {
+    background:transparent;
+    border:1px solid rgba(255,255,255,.2);
+    color:white;
+}
+
+/* HERO */
+.hero {
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+}
+
+.hero-content {
+    max-width:900px;
+    z-index:2;
+}
+
+.hero h1 {
+    font-size:5rem;
+    line-height:1.1;
+    margin-bottom:20px;
+}
+
+.hero p {
+    font-size:1.2rem;
+    color:#94a3b8;
+    margin-bottom:40px;
+}
+
+.hero-buttons {
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.aurora {
+    position:absolute;
+    border-radius:50%;
+    filter:blur(120px);
+    opacity:.5;
+}
+
+.a1 {
+    width:500px;
+    height:500px;
+    background:#00f7ff;
+    animation:move1 12s infinite alternate;
+}
+
+.a2 {
+    width:450px;
+    height:450px;
+    background:#8b5cf6;
+    animation:move2 15s infinite alternate;
+}
+
+.a3 {
+    width:400px;
+    height:400px;
+    background:#00ffa6;
+    animation:move3 10s infinite alternate;
+}
+
+/*
+parte da animação da bola se mexendo
+*/
+
+@keyframes move1 {
+    from{transform:translate(-400px,-200px);}
+    to{transform:translate(200px,150px);}
+}
+
+@keyframes move2 {
+    from{transform:translate(400px,-150px);}
+    to{transform:translate(-200px,250px);}
+}
+
+@keyframes move3 {
+    from{transform:translate(0,300px);}
+    to{transform:translate(250px,-100px);}
+}
+
+/*
+parte da animação da bola se mexendo
+*/
+.stats {
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.stat {
+    background:rgba(255,255,255,.05);
+    padding:35px;
+    border-radius:20px;
+    backdrop-filter:blur(20px);
+    text-align:center;
+}
+
+.stat h3 {
+    font-size:3rem;
+    color:#00f7ff;
+}
+
+.features-grid,
+.testimonials {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card,
+.testimonial {
+    background:rgba(255,255,255,.05);
+    padding:30px;
+    border-radius:20px;
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.card:hover {
+    transform:translateY(-10px);
+    transition:.3s;
+}
+
+.timeline {
+    max-width:900px;
+    margin:auto;
+}
+
+.timeline-content {
+    background:rgba(255,255,255,.05);
+    padding:25px;
+    margin-bottom:20px;
+    border-radius:15px;
+}
+
+.faq {
+    max-width:900px;
+    margin:auto;
+}
+
+.faq-item {
+    background:rgba(255,255,255,.05);
+    margin-bottom:15px;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.faq-question {
+    padding:25px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.faq-answer {
+    max-height:0;
+    overflow:hidden;
+    transition:.4s;
+    padding:0 25px;
+}
+
+.faq-item.active .faq-answer {
+    max-height:200px;
+    padding:0 25px 25px;
+}
+
+.cta {
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+}
+
+.cta-glow {
+    position:absolute;
+    border-radius:50%;
+    filter:blur(120px);
+    opacity:.45;
+    pointer-events:none;
+    z-index:0;
+}
+
+.cta-glow-1 {
+    width:450px;
+    height:450px;
+    background:#00f7ff;
+    top:-150px;
+    left:5%;
+    animation:move1 12s infinite alternate;
+}
+
+.cta-glow-2 {
+    width:400px;
+    height:400px;
+    background:#8b5cf6;
+    bottom:-150px;
+    right:5%;
+    animation:move2 15s infinite alternate;
+}
+
+.cta-box {
+    position:relative;
+    z-index:1;
+    max-width:1000px;
+    margin:0 auto;
+    background:rgba(255,255,255,.06);
+    backdrop-filter:blur(25px);
+    -webkit-backdrop-filter:blur(25px);
+    border:1px solid rgba(255,255,255,.12);
+    padding:60px;
+    border-radius:30px;
+    box-shadow:0 8px 32px rgba(0,0,0,.3);
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+    text-align:left;
+}
+
+.cta-text {
+    flex:1;
+}
+
+.cta-text h2 {
+    text-align:left;
+    margin-bottom:15px;
+}
+
+.cta-text p {
+    color:#94a3b8;
+    margin-bottom:30px;
+}
+
+.cta-image {
+    flex-shrink:0;
+}
+
+.cta-image img {
+    max-width:240px;
+    width:100%;
+    border-radius:24px;
+    box-shadow:0 20px 60px rgba(0,0,0,.5);
+}
+
+.reveal {
+    opacity:0;
+    transform:translateY(40px);
+    transition:.8s;
+}
+
+.reveal.show {
+    opacity:1;
+    transform:translateY(0);
+}
+
+@media(max-width:900px) {
+    .hero h1 {
+        font-size:3rem;
+    }
+
+    .stats {
+        grid-template-columns:1fr 1fr;
+    }
+
+    .nav-links a {
+        display:none;
+    }
+
+    .cta-box {
+        padding:40px 25px;
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .cta-text h2 {
+        text-align:center;
+    }
+
+    .cta-image img {
+        max-width:200px;
+    }
+}
