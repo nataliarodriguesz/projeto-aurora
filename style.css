@@ -135,6 +135,7 @@ h2 {
     flex-wrap:wrap;
 }
 
+/* ANIMAÇÃO DE FUNDO */
 .aurora {
     position:absolute;
     border-radius:50%;
@@ -163,10 +164,7 @@ h2 {
     animation:move3 10s infinite alternate;
 }
 
-/*
-parte da animação da bola se mexendo
-*/
-
+/* KEYFRAMES */
 @keyframes move1 {
     from{transform:translate(-400px,-200px);}
     to{transform:translate(200px,150px);}
@@ -182,9 +180,7 @@ parte da animação da bola se mexendo
     to{transform:translate(250px,-100px);}
 }
 
-/*
-parte da animação da bola se mexendo
-*/
+/* ESTATÍTICAS */
 .stats {
     display:grid;
     grid-template-columns:repeat(4,1fr);
@@ -204,6 +200,7 @@ parte da animação da bola se mexendo
     color:#00f7ff;
 }
 
+/* SEÇÃO DE FUNCIONALIDADES */
 .features-grid,
 .testimonials {
     display:grid;
@@ -225,6 +222,7 @@ parte da animação da bola se mexendo
     transition:.3s;
 }
 
+/* SEÇÃO DE PASSO A PASSO */
 .timeline {
     max-width:900px;
     margin:auto;
@@ -237,6 +235,7 @@ parte da animação da bola se mexendo
     border-radius:15px;
 }
 
+/* SEÇÃO DE FAQ */
 .faq {
     max-width:900px;
     margin:auto;
@@ -267,6 +266,7 @@ parte da animação da bola se mexendo
     padding:0 25px 25px;
 }
 
+/* SEÇÃO FINAL */
 .cta {
     text-align:center;
     position:relative;
@@ -355,6 +355,7 @@ parte da animação da bola se mexendo
     transform:translateY(0);
 }
 
+/* RESPONSIVIDADE */
 @media(max-width:900px) {
     .hero h1 {
         font-size:3rem;
